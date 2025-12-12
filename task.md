@@ -1,0 +1,30 @@
+# GIKI Raabta - Project Tasks
+
+- [x] Project Setup <!-- id: 0 -->
+    - [x] Create initial file structure <!-- id: 1 -->
+- [x] Implementation <!-- id: 2 -->
+    - [x] Implement `User` class <!-- id: 3 -->
+    - [x] Implement `UserManager` class with file handling <!-- id: 4 -->
+    - [x] Implement `main` logic (Login/Register loop) <!-- id: 5 -->
+- [x] Verification <!-- id: 6 -->
+    - [x] Compile and run application <!-- id: 7 -->
+    - [x] Test Registration and Login flows <!-- id: 8 -->
+    - [x] Verify persistence (users.txt) <!-- id: 9 -->
+- [x] Refactoring <!-- id: 10 -->
+    - [x] Remove `std::` from User.h/cpp <!-- id: 11 -->
+    - [x] Remove `std::` from UserManager.h/cpp <!-- id: 12 -->
+    - [x] Remove `std::` from main.cpp <!-- id: 13 -->
+- [x] Complaint Module <!-- id: 14 -->
+    - [x] Create `Complaint` struct <!-- id: 15 -->
+    - [x] Implement `ComplaintSystem` with Max-Heap (No STL) <!-- id: 16 -->
+    - [x] Implement `calculatePriority()` and Lodge/Resolve logic <!-- id: 17 -->
+    - [x] Implement File I/O for complaints <!-- id: 18 -->
+    - [x] Integrate Complaint System into `main.cpp` <!-- id: 19 -->
+- [x] Events Module <!-- id: 20 -->
+    - [x] Create `Event` struct and DLL Node <!-- id: 21 -->
+    - [x] Implement `EventManager` (Doubly Linked List) <!-- id: 22 -->
+    - [x] Implement File I/O for Events <!-- id: 23 -->
+    - [x] Integrate into `main.cpp` (Add/View Loop) <!-- id: 24 -->
+- [x] UI Polish <!-- id: 25 -->
+    - [x] Add ASCII Art Logo <!-- id: 26 -->
+    - [x] Refine Admin/Student Menus <!-- id: 27 -->

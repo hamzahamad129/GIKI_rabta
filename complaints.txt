@@ -1,0 +1,2 @@
+1 70 adnan Electricity Test Persistence
+2 30 Adnan WiFi Line broken
