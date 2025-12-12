@@ -64,9 +64,11 @@ Students can register a new account directly through the main menu.
 * `ComplaintSystem.cpp` - Contains the Max-Heap logic for maintenance.
 * `EventManager.cpp` - Manages the linked list for the event feed.
 * `UserManager.cpp` - Handles authentication and file I/O for users.
-* `data/` - Directory containing text files for data persistence.
+
 
 ## Team
-* [Your Name]
-* [Teammate Name]
-* [Teammate Name]
+* Adnan Hunzai
+* Sohail Karim
+* Hamzah Hammad
+* Jaffer Khan
+
