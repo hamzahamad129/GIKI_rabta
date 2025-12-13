@@ -1,2 +1,2 @@
-1 70 adnan Electricity Test Persistence
 2 30 Adnan WiFi Line broken
+3 10 Adnan electricity No electricity since yesterday
