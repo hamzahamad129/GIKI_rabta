@@ -7,7 +7,7 @@ GIKI Raabta is a terminal-based application designed to streamline residential l
 
 Unlike standard complaint portals that treat every issue equally, GIKI Raabta uses an algorithmic approach to prioritize maintenance tasks based on severity. It also features a centralized event feed to replace scattered notices.
 
-## Technical Implementation
+## Technical Implementations
 * **Language:** C++ (Standard 17)
 * **Architecture:** Modular OOP design (Classes for Users, Complaints, Events)
 * **Data Persistence:** File Handling (.txt database)
